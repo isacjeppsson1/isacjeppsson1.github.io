@@ -1,6 +1,10 @@
 /* ============================================================
    Elin & Isac — Wedding landing page
    Classic & elegant theme
+   357796
+   3a748d
+   #a1cad3
+   5c99b8
    ============================================================ */
 
 :root {
@@ -357,10 +361,14 @@ a { color: inherit; text-decoration: none; }
 .timeline__day-badge {
   position: relative;
   z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
   background: var(--paper);
   border: 1px solid var(--line);
   padding: 1.75rem 2rem;
-  text-align: center;
+  text-align: left;
   width: calc(50% - 2.75rem);
 }
 .timeline__day-date {
@@ -378,8 +386,14 @@ a { color: inherit; text-decoration: none; }
   line-height: 1.2;
   margin-top: 0.2rem;
 }
-.timeline__tba {
-  margin: 0.9rem 0 0;
+.timeline__venue {
+  margin: 0.3rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+.timeline__note {
+  margin-top: 1.5rem;
+  text-align: center;
   font-size: 0.85rem;
   letter-spacing: 0.05em;
   color: var(--muted);
@@ -450,13 +464,6 @@ a { color: inherit; text-decoration: none; }
   border: 1px solid var(--dark-line);
   border-radius: 2px;
   padding: 2.5rem 2rem;
-}
-.venue-card__event {
-  font-size: 0.72rem;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--gold);
-  margin-bottom: 1.25rem;
 }
 .venue-card__name {
   font-family: var(--font-head);
@@ -747,7 +754,11 @@ a { color: inherit; text-decoration: none; }
     justify-content: flex-start;
     padding: 0 0 2.25rem 2.5rem;
   }
-  .timeline__day-badge { width: 100%; }
+  .timeline__day-badge {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
   .timeline__item,
   .timeline__item--right {
     width: 100%;

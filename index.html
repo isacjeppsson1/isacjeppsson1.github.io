@@ -22,7 +22,6 @@
   <header class="nav" id="top">
     <nav class="nav__links" id="navLinks">
       <a href="#schedule">Schema</a>
-      <a href="#venue">Lokal</a>
       <a href="#toastmasters">Toastmasters</a>
       <a href="#registry">Presentlista</a>
     </nav>
@@ -46,42 +45,6 @@
   <img class="hero__bg" src="assets/img/main2.JPG" alt="" aria-hidden="true" />
 
   <main>
-    <!-- LOKALER -->
-    <section class="section section--dark" id="venue">
-      <div class="section__head reveal">
-        <p class="section__eyebrow">Hitta hit</p>
-        <h2 class="section__title">Lokaler</h2>
-      </div>
-
-      <div class="venues">
-        <!-- >>> EDIT <<<  tre lokaler. Uppdatera namn, adress och
-                "Hitta hit"-länkens query-parameter för varje. -->
-        <article class="venue-card reveal">
-          <p class="venue-card__event">Mingel · Fredag 16 juli</p>
-          <h3 class="venue-card__name">Hedmansgården</h3>
-          <a class="btn btn--ghost btn--small" href="https://www.google.com/maps/search/?api=1&query=Hedmansg%C3%A5rden" target="_blank" rel="noopener">
-            Hitta hit
-          </a>
-        </article>
-
-        <article class="venue-card reveal">
-          <p class="venue-card__event">Vigsel · Lördag 17 juli</p>
-          <h3 class="venue-card__name">Lilla Isie kyrka</h3>
-          <a class="btn btn--ghost btn--small" href="https://www.google.com/maps/search/?api=1&query=Lilla%20Isie%20kyrka" target="_blank" rel="noopener">
-            Hitta hit
-          </a>
-        </article>
-
-        <article class="venue-card reveal">
-          <p class="venue-card__event">Fest · Lördag 17 juli</p>
-          <h3 class="venue-card__name">Lilla Isie Boställe</h3>
-          <a class="btn btn--ghost btn--small" href="https://www.google.com/maps/search/?api=1&query=Lilla%20Isie%20Bost%C3%A4lle" target="_blank" rel="noopener">
-            Hitta hit
-          </a>
-        </article>
-      </div>
-    </section>
-
     <img class="section-img" src="assets/img/gården.jpg" alt="" aria-hidden="true" loading="lazy" />
     <img class="section-img" src="assets/img/kyrka.jpg" alt="" aria-hidden="true" loading="lazy" />
     <img class="section-img" src="assets/img/lokal.jpg" alt="" aria-hidden="true" loading="lazy" />
@@ -90,7 +53,6 @@
     <section class="section" id="schedule">
       <div class="section__head reveal">
         <p class="section__eyebrow">Två dagar av firande</p>
-        <h2 class="section__title">Schema</h2>
       </div>
 
       <ol class="timeline">
@@ -98,9 +60,14 @@
 
         <li class="timeline__day reveal">
           <div class="timeline__day-badge">
-            <span class="timeline__day-date">Fredag · 16 juli</span>
-            <span class="timeline__day-title">Mingel</span>
-            <p class="timeline__tba">Tider anges senare (TBA).</p>
+            <div class="timeline__day-info">
+              <span class="timeline__day-date">Fredag · 16 juli</span>
+              <span class="timeline__day-title">Mingel</span>
+              <p class="timeline__venue">Hedmansgården</p>
+            </div>
+            <a class="btn btn--ghost btn--small" href="https://www.google.com/maps/search/?api=1&query=Hedmansg%C3%A5rden" target="_blank" rel="noopener">
+              Hitta hit
+            </a>
           </div>
         </li>
         <!--
@@ -122,9 +89,27 @@
 
         <li class="timeline__day reveal">
           <div class="timeline__day-badge">
-            <span class="timeline__day-date">Lördag · 17 juli</span>
-            <span class="timeline__day-title">Bröllopet</span>
-            <p class="timeline__tba">Tider anges senare (TBA).</p>
+            <div class="timeline__day-info">
+              <span class="timeline__day-date">Lördag · 17 juli</span>
+              <span class="timeline__day-title">Vigsel</span>
+              <p class="timeline__venue">Lilla Isie kyrka</p>
+            </div>
+            <a class="btn btn--ghost btn--small" href="https://www.google.com/maps/search/?api=1&query=Lilla%20Isie%20kyrka" target="_blank" rel="noopener">
+              Hitta hit
+            </a>
+          </div>
+        </li>
+
+        <li class="timeline__day reveal">
+          <div class="timeline__day-badge">
+            <div class="timeline__day-info">
+              <span class="timeline__day-date">Lördag · 17 juli</span>
+              <span class="timeline__day-title">Festen</span>
+              <p class="timeline__venue">Lilla Isie Boställe</p>
+            </div>
+            <a class="btn btn--ghost btn--small" href="https://www.google.com/maps/search/?api=1&query=Lilla%20Isie%20Bost%C3%A4lle" target="_blank" rel="noopener">
+              Hitta hit
+            </a>
           </div>
         </li>
         <!--
@@ -165,6 +150,7 @@
         </li>
         -->
       </ol>
+      <p class="timeline__note">Tider anges senare</p>
     </section>
 
     <img class="section-img" src="assets/img/zip1.JPG" alt="" aria-hidden="true" loading="lazy" />
