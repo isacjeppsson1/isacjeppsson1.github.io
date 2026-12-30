@@ -22,7 +22,6 @@ document.addEventListener("DOMContentLoaded", () => {
 /* ---------- Klistrad navigering ---------- */
 function initNav() {
   const nav = document.querySelector(".nav");
-  const heroImg = document.querySelector(".hero__bg");
 
   const onScroll = () => {
     const scrolled = window.scrollY > 40;
@@ -31,14 +30,17 @@ function initNav() {
   onScroll();
   window.addEventListener("scroll", onScroll, { passive: true });
 
-  if (heroImg) {
+  const fadeImgs = document.querySelectorAll(".hero__bg, .section-img");
+  if (fadeImgs.length) {
     const imgObserver = new IntersectionObserver(
-      ([entry]) => {
-        heroImg.classList.toggle("is-visible", entry.isIntersecting);
+      (entries) => {
+        entries.forEach((entry) => {
+          entry.target.classList.toggle("is-visible", entry.isIntersecting);
+        });
       },
       { threshold: 0.2 }
     );
-    imgObserver.observe(heroImg);
+    fadeImgs.forEach((img) => imgObserver.observe(img));
   }
 
   const hero = document.querySelector(".hero");

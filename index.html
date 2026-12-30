@@ -33,7 +33,7 @@
   <section class="hero" id="home">
     <div class="hero__content">
       <img class="hero__blob" src="assets/img/blob-blå.png" alt="" aria-hidden="true" />
-      <img class="hero__blob hero__blob--bottom" src="assets/img/blob-rosa.png" alt="" aria-hidden="true" />
+      <img class="hero__blob hero__blob--bottom" src="assets/img/blob-brun.png" alt="" aria-hidden="true" />
       <h1 class="hero__names">
         <span class="hero__name">Elin</span>
         <span class="hero__amp">&amp;</span>
@@ -43,7 +43,7 @@
       <p class="hero__place">Lilla Isie, Skåne</p>
     </div>
   </section>
-  <img class="hero__bg" src="assets/img/main.jpg" alt="" aria-hidden="true" />
+  <img class="hero__bg" src="assets/img/main2.JPG" alt="" aria-hidden="true" />
 
   <main>
     <!-- LOKALER -->
@@ -54,7 +54,6 @@
       </div>
 
       <div class="venues">
-        <img class="venue-blob" src="assets/img/blob-grönrosa.png" alt="" aria-hidden="true" />
         <!-- >>> EDIT <<<  tre lokaler. Uppdatera namn, adress och
                 "Hitta hit"-länkens query-parameter för varje. -->
         <article class="venue-card reveal">
@@ -82,6 +81,10 @@
         </article>
       </div>
     </section>
+
+    <img class="section-img" src="assets/img/gården.jpg" alt="" aria-hidden="true" loading="lazy" />
+    <img class="section-img" src="assets/img/kyrka.jpg" alt="" aria-hidden="true" loading="lazy" />
+    <img class="section-img" src="assets/img/lokal.jpg" alt="" aria-hidden="true" loading="lazy" />
 
     <!-- SCHEMA / TIDSLINJE -->
     <section class="section" id="schedule">
@@ -164,22 +167,27 @@
       </ol>
     </section>
 
-    <div class="section-divider">
-      <img src="assets/img/blob-grön.png" alt="" aria-hidden="true" />
-    </div>
+    <img class="section-img" src="assets/img/zip1.JPG" alt="" aria-hidden="true" loading="lazy" />
 
     <!-- BOENDE -->
     <section class="section section--dark" id="boende">
       <div class="section__head reveal">
         <h2 class="section__title">Boende</h2>
         <p class="section__lead">Vill du övernatta under helgen? Underbart!</p>
-        <p class="section__lead">Här kommer ett par tips på boenden i närheten for varierande budget:</p>
+        <p class="section__lead">Här kommer några tips på boenden i närheten för varierande budget:</p>
       </div>
 
       <div class="venues">
         <article class="venue-card reveal">
           <h3 class="venue-card__name">Smygehus Havsbad</h3>
           <a class="btn btn--ghost btn--small" href="https://smygehushavsbad.se" target="_blank" rel="noopener">
+            Besök webbplats
+          </a>
+        </article>
+
+        <article class="venue-card reveal">
+          <h3 class="venue-card__name">Äspögården</h3>
+          <a class="btn btn--ghost btn--small" href="https://www.aspogarden.com/" target="_blank" rel="noopener">
             Besök webbplats
           </a>
         </article>
@@ -192,6 +200,8 @@
         </article>
       </div>
     </section>
+
+    <img class="section-img" src="assets/img/pool.JPG" alt="" aria-hidden="true" loading="lazy" />
 
     <!-- TOASTMASTERS -->
     <section class="section" id="toastmasters">
@@ -206,13 +216,9 @@
       </div>
 
       <div class="toasters">
-        <!-- >>> EDIT <<<  Byt ut .ph-platshållaren mot ett foto:
-                 <img src="assets/img/axel.jpg" alt="Axel Lundius" loading="lazy" />
-               Uppdatera namn, text och kontaktuppgifter för varje person. -->
+        <!-- >>> EDIT <<<  Uppdatera kontaktuppgifterna för varje person. -->
+        <img class="toasters__photo" src="assets/img/toast.JPG" alt="Axel &amp; Tekla" loading="lazy" />
         <article class="toaster reveal">
-          <div class="toaster__photo">
-            <div class="ph"><span>Foto</span></div>
-          </div>
           <div class="toaster__body">
             <h3 class="toaster__name">Axel Lundius</h3>
             <div class="toaster__contact">
@@ -223,9 +229,6 @@
         </article>
 
         <article class="toaster reveal">
-          <div class="toaster__photo">
-            <div class="ph ph--2"><span>Foto</span></div>
-          </div>
           <div class="toaster__body">
             <h3 class="toaster__name">Tekla Isell</h3>
             <div class="toaster__contact">
@@ -237,15 +240,18 @@
       </div>
     </section>
 
+    <img class="section-img" src="assets/img/peace.JPG" alt="" aria-hidden="true" loading="lazy" />
+
     <!-- KLÄDKOD -->
     <section class="section section--dark" id="dresscode">
-      <img class="section__blob" src="assets/img/blob-turkos.png" alt="" aria-hidden="true" />
       <div class="section__head reveal">
         <p class="section__eyebrow">Vad ska jag ha på mig?</p>
         <h2 class="section__title">Klädkod</h2>
         <p class="section__lead">Mörk kostym</p>
       </div>
     </section>
+
+    <img class="section-img" src="assets/img/fot.JPG" alt="" aria-hidden="true" loading="lazy" />
 
     <!-- PRESENTLISTA -->
     <section class="section section--tint" id="registry">
@@ -261,6 +267,8 @@
       </div>
     </section>
 
+    <img class="section-img" src="assets/img/puss.jpeg" alt="" aria-hidden="true" loading="lazy" />
+
     <!-- RSVP -->
     <section class="section" id="rsvp">
       <div class="section__head reveal">
@@ -268,6 +276,11 @@
         <h2 class="section__title">RSVP</h2>
         <p class="section__lead">
           Var snäll och meddela oss senast <strong>30 april 2027</strong>.
+        </p>
+        <p class="section__lead">
+          Vi älskar era barn, men den här kvällen ser vi fram emot att få fira
+          tillsammans med er vuxna. Vi hoppas att ni har möjlighet att skaffa
+          barnvakt och njuta av en festlig kväll tillsammans med oss!
         </p>
       </div>
 

@@ -1,0 +1,240 @@
+/* ============================================================
+   Elin & Isac — Inbjudan, UTKAST (front & back)
+   A5 (148 x 210 mm) — bild-ledd, mindre formell variant.
+   Samma palett & typsnitt som bröllopssajten.
+   ============================================================ */
+
+:root {
+  --ivory: #EDEAD3;
+  --paper: #faf8ef;
+  --ink: #580F1C;
+  --muted: #96606a;
+  --gold: #a3855c;
+  --line: #d9d3b8;
+  --sand: #e3ddc2;
+  --dark: #2e141a;
+  --dark-line: rgba(255, 255, 255, 0.18);
+
+  --font-head: "Playfair Display", Georgia, serif;
+  --font-body: "Playfair Display", Georgia, serif;
+
+  /* A5 portrait */
+  --card-w: 148mm;
+  --card-h: 210mm;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* On-screen preview backdrop (removed when printing) */
+body {
+  background: #d9d4c0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 28px;
+}
+
+img { max-width: 100%; display: block; }
+
+/* ---------- The card (shared by front & back) ---------- */
+.card {
+  position: relative;
+  width: var(--card-w);
+  height: var(--card-h);
+  background: var(--paper);
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(38, 36, 31, 0.22);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 14mm;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+/* Thin inner frame, echoing the site's bordered cards */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 7mm;
+  border: 1px solid var(--line);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* Decorative blob accents, peeking from behind the photo */
+.card__blob {
+  position: absolute;
+  width: 36mm;
+  height: auto;
+  z-index: 0;
+}
+.card__blob--tl { top: 4mm; left: 4mm; }
+.card__blob--br { bottom: 4mm; right: 4mm; }
+
+.card__inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* ---------- Photo, matted like a print ---------- */
+.photo {
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--line);
+  padding: 3.5mm;
+}
+.photo img {
+  width: 100%;
+  object-fit: cover;
+}
+.photo--front img { height: 115mm; }
+.photo--back img { height: 76mm; }
+
+/* ---------- Typography (matches the site) ---------- */
+.eyebrow {
+  font-weight: 500;
+  font-size: 8pt;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 6mm;
+}
+.names {
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: 24pt;
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-top: 8mm;
+}
+.names .amp {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--gold);
+  margin: 0 0.12em;
+}
+.rule {
+  width: 22mm;
+  height: 1px;
+  background: var(--gold);
+  margin: 5mm auto;
+}
+.date {
+  font-family: var(--font-head);
+  font-weight: 500;
+  font-size: 13pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.place {
+  font-weight: 400;
+  font-size: 8pt;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-top: 2.5mm;
+}
+
+/* ---------- Back: compact day lines ---------- */
+.days {
+  margin-top: 7mm;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5mm;
+}
+.day {
+  font-size: 9pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(244, 241, 234, 0.85);
+}
+.day__date {
+  color: var(--gold);
+  margin-right: 3mm;
+}
+
+/* ---------- Back: QR block ---------- */
+.qr {
+  margin-top: 6mm;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3mm;
+}
+.qr__label {
+  font-size: 8pt;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.qr__box {
+  width: 30mm;
+  height: 30mm;
+  border: 1px dashed var(--gold);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.qr__box img { width: 100%; height: 100%; object-fit: contain; }
+.qr__box span {
+  font-size: 8pt;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.qr__url {
+  font-size: 9pt;
+  letter-spacing: 0.06em;
+  color: rgba(244, 241, 234, 0.7);
+}
+
+/* ---------- Back: RSVP line ---------- */
+.rsvp {
+  margin-top: 5mm;
+  font-style: italic;
+  font-size: 9pt;
+  letter-spacing: 0.08em;
+  color: rgba(244, 241, 234, 0.7);
+}
+
+/* ---------- Dark card variant (back) ---------- */
+.card--dark {
+  background: var(--dark);
+  color: #f4f1ea;
+}
+.card--dark::before { border-color: var(--dark-line); }
+.card--dark .photo {
+  background: transparent;
+  border-color: var(--dark-line);
+}
+
+/* ---------- Print ---------- */
+@page { size: A5 portrait; margin: 0; }
+@media print {
+  html, body { background: #fff; padding: 0; }
+  body { display: block; }
+  .card {
+    box-shadow: none;
+    margin: 0;
+    width: var(--card-w);
+    height: var(--card-h);
+  }
+}
